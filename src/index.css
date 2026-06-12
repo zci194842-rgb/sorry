@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=ZCOOL+KuaiLe&family=Inter:wght@300..700&family=Noto+Sans+SC:wght@300..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Fredoka", "Noto Sans SC", sans-serif;
+  --font-serif: "ZCOOL KuaiLe", "Fredoka", "Noto Sans SC", cursive, sans-serif;
+  --font-cute: "ZCOOL KuaiLe", "Fredoka", "Noto Sans SC", cursive, sans-serif;
+}
+
+/* Animations */
+@keyframes heartBeat {
+  0% { transform: scale(1); }
+  14% { transform: scale(1.08); }
+  28% { transform: scale(1); }
+  42% { transform: scale(1.08); }
+  70% { transform: scale(1); }
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0) scale(1); opacity: 0.8; }
+  100% { transform: translateY(-100px) scale(0.8); opacity: 0; }
+}
+
+.heart-beat {
+  animation: heartBeat 2s infinite;
+}
+
+.floating-bubbles {
+  pointer-events: none;
+}
+
+/* Natural noise grain overlay to match premium aesthetic */
+.natural-grain-overlay {
+  pointer-events: none;
+  opacity: 0.025;
+  background-image: url('data:image/svg+xml,%3Csvg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"%3E%3Cfilter id="noiseFilter"%3E%3CfeTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/%3E%3C/filter%3E%3Crect width="100%25" height="100%25" filter="url(%23noiseFilter)"/%3E%3C/svg%3E');
+}
+
+@keyframes rainFall {
+  0% { transform: translateY(-50px) translateX(0) rotate(15deg); opacity: 0; }
+  10% { opacity: 0.4; }
+  90% { opacity: 0.4; }
+  100% { transform: translateY(600px) translateX(-150px) rotate(15deg); opacity: 0; }
+}
+
+.animate-rain {
+  animation: rainFall 1.5s linear infinite;
+}
+
+@keyframes floatBubbleUp {
+  0% { transform: translateY(100%) scale(0.8); opacity: 0; }
+  50% { opacity: 0.5; }
+  100% { transform: translateY(-120%) scale(1.2); opacity: 0; }
+}
+
+.animate-bubble-float {
+  animation: floatBubbleUp 4s ease-in infinite;
+}
+
+

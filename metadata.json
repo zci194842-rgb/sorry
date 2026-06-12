@@ -1,0 +1,6 @@
+{
+  "name": "道歉卡片",
+  "description": "一份诚挚又充满趣味的专属道歉互动卡片。支持自定义姓名、道歉誓言及分享链接，自带「无法拒绝」的趣味互动按钮，帮你重获好友的笑容。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
